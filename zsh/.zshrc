@@ -6,6 +6,7 @@ export PNPM_HOME="$HOME/Library/pnpm"
 export SPACESHIP_CONFIG="$HOME/.zsh/spaceship.zsh"
 export HOMEBREW_NO_ASK=1
 export HOMEBREW_NO_ENV_HINTS=1
+export CMD_ZDR=1
 
 typeset -U path
 path=(
@@ -64,11 +65,3 @@ source ~/.zsh/aliases.zsh
 source ~/.zsh/plugins_after.zsh
 
 [[ -f ~/.zshrc_local_after ]] && source ~/.zshrc_local_after
-
-# >>> otty shell integration >>>
-# Added by Otty — toggle in Settings > Shell > Shell Integration.
-# Inert unless launched by Otty (it sets $OTTY_SHELL_INTEGRATION).
-if [ -n "$ZSH_VERSION" ] && [ -n "$OTTY_SHELL_INTEGRATION" ] && [ -r "$OTTY_SHELL_INTEGRATION/otty-integration.zsh" ]; then
-  . "$OTTY_SHELL_INTEGRATION/otty-integration.zsh"
-fi
-# <<< otty shell integration <<<

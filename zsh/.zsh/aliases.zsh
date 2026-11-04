@@ -24,6 +24,9 @@ alias kt="eza -T --level=2 --icons --group-directories-first"
 # cat
 alias cat="bat -P"
 
+# du
+alias du="dust"
+
 # git
 function git_develop_branch() {
   command git rev-parse --git-dir &>/dev/null || return

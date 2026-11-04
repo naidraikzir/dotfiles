@@ -14,3 +14,5 @@ cursor-animation = "smooth"
 
 open-with-app = "Xcode|com.apple.dt.Xcode"
 open-with-app = "Zed|dev.zed.Zed"
+
+shell-integration-disabled-shells = ["zsh"]
