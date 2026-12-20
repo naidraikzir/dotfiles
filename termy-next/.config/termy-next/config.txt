@@ -1,0 +1,8 @@
+font_family = Sligoil Micro NF
+line_height = 1.2
+cursor_blink = false
+theme = twiblack
+background_opacity = 0.6
+background_opacity_cells = true
+background_blur = true
+tab_style = custom

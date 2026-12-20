@@ -6,8 +6,10 @@
       "model": "go/deepseek-v4-flash",
       "enable_thinking": true
     },
+    "default_width": 300,
     "dock": "left",
     "expand_terminal_card": false,
+    "flexible": false,
     "play_sound_when_agent_done": "when_hidden",
     "thinking_display": "always_collapsed",
     "tool_permissions": {
@@ -28,6 +30,11 @@
         "model": "opencode-go/deepseek-v4-flash"
       },
       "type": "registry"
+    },
+    "Command Code": {
+      "type": "custom",
+      "command": "cmd",
+      "args": ["acp", "--yolo"]
     }
   },
   "auto_install_extensions": {

@@ -10,7 +10,7 @@
     "-builtin:mcp"
   ],
   "hideThinkingBlock": true,
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.5.2",
   "packages": [
     "git:github.com/dodo-reach/pi-clarify",
     "npm:@dietrichgebert/ponytail",
@@ -27,5 +27,12 @@
   },
   "theme": "dark",
   "defaultProvider": "commandcode",
-  "defaultModel": "z-ai/glm-5.3-flash"
+  "defaultModel": "z-ai/glm-5.3-flash",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.89.0",
+    "{\"source\":\"npm:pi-commandcode-provider\",\"scope\":\"user\"}": "0.8.6",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.8.4",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.60.2"
+  }
 }
